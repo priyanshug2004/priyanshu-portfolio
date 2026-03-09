@@ -102,7 +102,7 @@ const Header: React.FC<HeaderProps> = ({ onNavigate, currentView }) => {
             {/* Desktop Download CV */}
             <a
               href="/resume/Priyanshu_Gupta_CV.pdf"
-              download
+              target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-2 border border-accent text-accent rounded-full text-sm font-semibold hover:bg-accent hover:text-background transition-all"
             >
