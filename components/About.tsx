@@ -28,11 +28,15 @@ const About: React.FC = () => {
             <ul className="space-y-4 text-base md:text-xl pt-[24px] text-[#B0B0B0] leading-relaxed mb-12 font-medium">
               <li className="flex items-start gap-4">
                 <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-accent shrink-0"></span>
-                <span>UI/UX Designer with experience in user research, interaction design, and high-fidelity interface development for web and mobile applications.</span>
+                <span>UI/UX and Product Designer with hands-on experience designing web and mobile products across SaaS, AI, fintech, e-commerce, and other industries.</span>
               </li>
               <li className="flex items-start gap-4">
                 <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-accent shrink-0"></span>
-                <span>Currently pursuing B.Tech in Computer Science (AI & ML), combining technical knowledge with user-centered design principles.</span>
+                <span>Experienced in working with UK and US clients, translating business requirements into intuitive, user-centered digital experiences.</span>
+              </li>
+              <li className="flex items-start gap-4">
+                <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-accent shrink-0"></span>
+                <span>Skilled in user research, information architecture, user flows, wireframing, prototyping, and high-fidelity UI design using Figma and Adobe tools.</span>
               </li>
               <li className="flex items-start gap-4">
                 <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-accent shrink-0"></span>

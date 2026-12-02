@@ -86,7 +86,7 @@ const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
             <div className="mt-8 flex items-center gap-4">
               <div className="flex items-center gap-2 text-[10px] font-mono text-textSecondary/60 uppercase tracking-[0.2em] font-bold">
                 <span className="text-accent">Current Location:</span>
-                <span>Roorkee, Uttarakhand</span>
+                <span>Indore, Madhya Pradesh</span>
               </div>
             </div>
           </motion.div>
@@ -133,13 +133,6 @@ const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
               </div>
             </div>
           </div>
-        </div>
-      </div>
-
-      <div className="absolute bottom-12 left-12 hidden lg:block">
-        <div className="flex items-center gap-6 text-[10px] font-mono text-textSecondary/40 uppercase tracking-[0.5em] font-bold">
-          <div className="w-20 h-[1px] bg-white/10"></div>
-          Digital Alchemist
         </div>
       </div>
     </section>

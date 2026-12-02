@@ -37,7 +37,7 @@ const Contact: React.FC = () => {
               <div className="flex items-center gap-3 mb-12 lg:mb-0">
                 <div className="w-2 h-2 rounded-full bg-accent animate-pulse shadow-[0_0_8px_rgba(255,106,0,0.8)]"></div>
                 <p className="text-sm md:text-base font-mono uppercase tracking-widest text-accent font-bold">
-                  Open to UI/UX Design Internships and Product Design Opportunities
+                  Open to UI/UX Design Freelancing and Full-time Product Design Opportunities
                 </p>
               </div>
             </div>
